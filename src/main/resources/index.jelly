@@ -1,0 +1,4 @@
+<?jelly escape-by-default='true'?>
+<div>
+    Pipeline MCP plugin - Pipeline specific extensions for <a href="https://plugins.jenkins.io/mcp-server/">Jenkins MCP Server Plugin</a>
+</div>
