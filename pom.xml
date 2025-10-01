@@ -57,7 +57,7 @@
     <dependency>
       <groupId>io.jenkins.plugins</groupId>
       <artifactId>mcp-server</artifactId>
-      <version>0.57.vc17d46a_5d10b_</version>
+      <version>0.90.v46fb_a_0b_0e4a_3</version>
     </dependency>
     <dependency>
       <groupId>org.jenkinsci.plugins</groupId>
